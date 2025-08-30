@@ -1,0 +1,17 @@
+{
+  "app": {
+    "title": "Netflix Clone",
+    "browse": "Browse",
+    "search": "Search",
+    "signin": "Sign In",
+    "signout": "Sign Out",
+    "language": "Language",
+    "popular": "Popular",
+    "watchNow": "Watch Now",
+    "myList": "My List"
+  },
+  "landing": {
+    "headline": "Unlimited movies, TV shows and more",
+    "cta": "Get Started"
+  }
+}
