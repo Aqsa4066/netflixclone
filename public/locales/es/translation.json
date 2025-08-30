@@ -1,0 +1,17 @@
+{
+  "app": {
+    "title": "Clon de Netflix",
+    "browse": "Explorar",
+    "search": "Buscar",
+    "signin": "Iniciar sesión",
+    "signout": "Cerrar sesión",
+    "language": "Idioma",
+    "popular": "Populares",
+    "watchNow": "Ver ahora",
+    "myList": "Mi lista"
+  },
+  "landing": {
+    "headline": "Películas y series ilimitadas y mucho más",
+    "cta": "Comenzar"
+  }
+}

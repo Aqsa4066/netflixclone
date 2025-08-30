@@ -5,77 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Netflix India - Watch TV Shows Online, Watch Movies Online</title>
   <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="/css/style.css" />
   <link rel="icon" href="../assets/images/favicon.ico">
 
-  <style>
-    /* Google Translate Widget Styling */
-    #google_translate_element .goog-te-gadget-simple {
-      background-color: rgba(0, 0, 0, 0.4) !important;
-      border: 1px solid rgba(255, 255, 255, 0.7) !important;
-      padding: 5px 8px !important;
-      border-radius: 4px !important;
-      cursor: pointer !important;
-      display: inline-block;
-    }
-    
-    #google_translate_element .goog-te-gadget-simple span {
-      color: white !important;
-      font-family: "Netflix Sans Bolder", "Poppins", sans-serif !important;
-      font-size: 14px !important;
-    }
-
-    #google_translate_element .goog-te-menu-value span:first-child {
-        display: none;
-    }
-    
-    #google_translate_element .goog-te-menu-value::after {
-        content: 'English';
-        padding-right: 5px;
-    }
-    
-    #google_translate_element .goog-te-gadget-icon {
-        display: none !important;
-    }
-    
-    body[data-theme="light"] #google_translate_element .goog-te-gadget-simple {
-      background-color: rgba(255, 255, 255, 0.9) !important;
-      border-color: rgba(0, 0, 0, 0.2) !important;
-    }
-    
-    body[data-theme="light"] #google_translate_element .goog-te-gadget-simple span {
-      color: #000 !important;
-    }
-    
-    /* Hide Google's top banner */
-    body > .skiptranslate {
-        display: none !important;
-    }
-    body {
-        top: 0px !important; 
-    }
-  </style>
-
-  <script type="text/javascript">
-    function googleTranslateElementInit() {
-      new google.translate.TranslateElement({
-        pageLanguage: 'en',
-        includedLanguages: 'en,hi,es,fr,de,ja,ko,zh-CN,ar',
-        layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
-        autoDisplay: false
-      }, 'google_translate_element');
-    }
-  </script>
-  <script type="text/javascript" src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </head>
 
-<body>
+<body data-theme="dark">
     <div class="main">
       <div class="box"></div>
       <nav>
         <span><img width="130" src="../assets/images/logo.svg" alt="Netflix Logo"/></span>
         <div class="nav-buttons">
           <button class="btn" id="theme-toggle">☀️</button>
-          <div id="google_translate_element" class="btn"></div>
+          <div id="root"></div>
           <a href="../pages/login.html" class="btn btn-red-sm">Sign In</a>
         </div>
       </nav>
@@ -267,6 +209,7 @@
       </div>
     </div>
     <!-- Chatbot Widget End -->
+    <script type="module" src="./main.jsx"></script>
     <script>
       // --- Chatbot Logic ---
       const GEMINI_API_KEY = "YOUR_GEMINI_API_KEY_HERE"; // IMPORTANT: Replace with your actual key
